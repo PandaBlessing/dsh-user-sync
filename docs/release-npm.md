@@ -114,7 +114,7 @@ git push origin master                      # Gitee：gray-panda/dsh-user-sync
 GitHub 镜像（`PandaBlessing/dsh-user-sync`）不能直接 `git push`（会被重置），用脚本按 API 同步：
 
 ```powershell
-node "$env:TEMP\dsh-asar\sync-github.mjs"
+node scripts/sync-github.mjs
 ```
 
 脚本会：读 `git ls-files` 全量上传 blobs → 建 tree → 以 GitHub main 为 parent 提交 → 更新 main。
